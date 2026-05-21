@@ -1,0 +1,10 @@
+[
+  {
+    "id": "taoyuan",
+    "name": "桃園市",
+    "zipName": "taoyuan-20mdem-2025.zip",
+    "url": "https://www.tgos.tw:443/MDE/VirtualDir_TC/Product/ba0fcc26-f82e-4345-bfc4-4785574d9014/分幅_桃園市20MDEM(2025).zip",
+    "sourceSrs": "EPSG:3826",
+    "expectedBytes": 20272123
+  }
+]
