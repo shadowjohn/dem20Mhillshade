@@ -17,3 +17,8 @@
 * 參考 `shadowjohn/dem20M_terrain` 的 README 結構補上目標、來源、工具、流程、輸出與驗證。
 * 納入 3WA 筆記 `id=2661` 與 `id=2669` 作為 DEM `.grd` 轉檔、SQLite/RTree 查詢流程的背景參考。
 * 保留來源 zip 與中繼成果在 `.gitignore`，僅簽入腳本、設定、文件與桃園 hillshade 成品。
+
+## 2026-05-21 16:45 - 3WA 筆記草稿
+
+* 依據本 repo 的桃園 DEM hillshade 產製流程，整理一篇可貼到 3WA 快寫筆記的文章。
+* 內容包含 TGOS 來源、GDAL 工具、`.grd` 轉 north-up GeoTIFF、稀疏 XYZ fallback、VRT 合併、`gdaldem hillshade`、預覽 PNG 與驗證方式。
